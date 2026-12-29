@@ -1,6 +1,6 @@
 # Project governance
 
-**Proposed governance charter — pending maintainer approval.**
+**Governance Charter**
 
 Noesis is an independent research and engineering project, with the long-term intention to establish a mission-driven nonprofit institution stewarding open intellectual infrastructure. Noesis Foundation is a working name and not represented here as an incorporated entity, approved charity, employer or legal owner. See [institutional mission](governance/mission.md).
 
