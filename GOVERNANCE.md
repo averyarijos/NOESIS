@@ -1,31 +1,24 @@
-# Project governance
+# Governance
 
-**Governance Charter**
+NOESIS is a publicly released research and engineering project. The public repository contains inspectable specifications and a runnable illustrative MEAP scenario; it does not represent a production Kernel or Workspace. This document describes project governance and the prospective institutional direction.
 
-Noesis is an independent research and engineering project, with the long-term intention to establish a mission-driven nonprofit institution stewarding open intellectual infrastructure. Noesis Foundation is a working name and not represented here as an incorporated entity, approved charity, employer or legal owner. See [institutional mission](governance/mission.md).
+## Current project
 
-## Stewardship and responsibilities
+The Noesis Project maintains the research repository, source-attributed methodological catalog, architecture materials, and available executable examples. Maintainers are responsible for repository stewardship, review, release notes, security response, and decisions about scope. Material changes should identify their evidence, assumptions, unresolved questions, and review path.
 
-- Founding maintainer: Avery Rijos, originator of the Noesis concept and author of CTPBOK; responsible for initial architecture review, provenance, and project direction.
-- Technical maintainers (future, appointed): software and architecture review, releases, security and maintenance.
-- Methodological reviewers (future): source fidelity, operational semantics, and the adequacy and proportionality of inquiry methods.
-- Research reviewers (future): comparator integrity, data governance and the distinction between tested behavior and empirical effectiveness.
-- Contributors: proposals, implementation, reproducible evidence, corrections and critique.
+Public availability does not itself grant a license to repository-authored material. See the [licensing plan](governance/licensing.md) for the current recommendation and open decisions.
 
-The project must not imply that prospective roles are staffed. A future nonprofit board would establish fiduciary governance, conflict-of-interest and compensation policies, and asset/IP stewardship under applicable law. Any commercial service or subsidiary would need separate approval and mission-aligned oversight.
+## Proposed future stewardship
 
-## Decision process
+The Noesis Foundation remains a prospective nonprofit steward, not an established or funded entity. Formation, legal status, governance, ownership and transfer of project assets remain undecided and require appropriate professional review. Until then, the project operates as a research and engineering initiative.
 
-1. State the issue, scope, affected parties, available alternatives, assumptions and consequences.
-2. Record proposals in an issue or architecture decision record and invite relevant review when the project accepts contributions.
-3. Evaluate evidence, compatibility, costs, security, source fidelity and unresolved disagreements.
-4. An authorized maintainer records the decision, rationale, limitations and reconsideration triggers. Consequential changes, releases, licenses and transfers require explicit approval.
-5. Revisit decisions when implementation, validation or community needs challenge them.
+## Principles
 
-Initially the founding maintainer is the proposed decision owner. The project should gradually separate review and release authority as its community and institutional capacity grow. Do not infer legal power from this proposed charter.
+- Preserve human authority over consequential judgments.
+- Make methodological choices, evidence, uncertainty, and limitations inspectable.
+- Respect disciplinary expertise and plural methods.
+- Invite criticism and preserve revisability.
+- Report negative and inconclusive research results.
+- Match claims to demonstrated implementation and evidence.
 
-## Openness and accountability
-
-Open by default after review: core design, documentation, code, hypotheses, benchmark methodology and shareable results. Protect credentials, personal data, confidential research, pre-disclosure security findings and restricted contracts. Review repository history before opening access. Disclose conflicts, funding constraints and limitations; do not present sponsor interests as evidence or grant exclusivity over the public methodology.
-
-See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [licensing](governance/licensing.md), and [public release checklist](governance/publication-checklist.md).
+For the project's mission and institutional direction, see [governance/mission.md](governance/mission.md).
