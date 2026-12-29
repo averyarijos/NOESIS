@@ -28,6 +28,18 @@ Advance human intellectual agency through accessible, inspectable, pluralistic, 
 | Noesis Workspace | Future human-facing environment, not implemented |
 | Noesis Project | Research and engineering initiative; proposed future nonprofit stewardship |
 
+## CTP and the CTPBOK in NOESIS
+
+**Critical Technical Pluralism (CTP)** is the meta-methodology that informs how NOESIS approaches inquiry. It treats methods as context-dependent intellectual operations: a method is selected because it fits a particular question, uncertainty, evidence base, purpose, scope, and set of constraints. CTP asks the system to make those choices visible, consider alternatives and limits, and revise its approach when results or circumstances warrant it. Pluralism here means maintaining access to different kinds of method and perspective, not treating all methods or claims as equally suitable.
+
+The **Critical Technical Pluralism Body of Knowledge (CTPBOK)** is the reference work that describes this methodological foundation. Reference Edition v2.0 organizes knowledge into 8 domains, 64 components, and 143 intellectual operations. An operation describes a kind of intellectual work and provides source-defined guidance about its purpose and use. The catalog in this repository is an attributed, normalized extraction of that edition, with source locators and editorial structure; it is methodological reference data, not executable software or an independently validated set of rules.
+
+NOESIS is the proposed computational infrastructure for putting that knowledge to work in a persistent inquiry. Its architecture represents an inquiry's purpose and scope, evidence, claims, uncertainty, decisions, and provenance. A methodological controller can use a pinned CTPBOK edition to identify relevant operations, check their applicability and prerequisites, and propose a sequence or set of options. Executors—people, models, algorithms, or tools—may carry out the work under explicit contracts. Results are recorded with their conditions and limitations, then reviewed and either accepted, revised, or used to reopen affected questions. Human authority remains central for consequential judgments and closure.
+
+In this relationship, **CTP supplies the methodological orientation; the CTPBOK supplies structured source knowledge; NOESIS supplies the computational architecture for representing, coordinating, and reviewing inquiry**. The catalog alone does not perform orchestration, and an operation's presence in the reference does not guarantee that it is appropriate or that an executor's result is correct. The proposed Kernel and Workspace remain future development. The released repository includes source materials, specifications, and a bounded illustrative MEAP scenario; it does not yet implement the full CTP-informed system or establish empirical gains in reasoning quality.
+
+For source attribution and extraction details, see [foundations and traceability](docs/foundations/README.md), [the method catalog](method-catalog.json), and [NOTICE](NOTICE). The [system architecture](docs/architecture/system-architecture.md) describes the proposed relationship in technical terms.
+
 ```mermaid
 flowchart TD
     U["Human objectives / inquiry"] --> K["Noesis Kernel: methodological control"]
