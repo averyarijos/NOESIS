@@ -1,0 +1,21 @@
+Noesis Project — attribution and provenance
+
+Methodological source:
+Avery Rijos, Critical Technical Pluralism: The CTP Body of Knowledge
+(CTPBOK), Reference Edition v2.0, 2026.
+Copyright © 2026 Avery Rijos.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+method-catalog.json is an attributed extraction from the supplied edition:
+layout and whitespace normalized; grouping, fields and numeric mention
+index are editorial. Source-derived descriptions and page locators should
+be checked against the reference edition. See docs/foundations/reference-traceability.md.
+
+The Noesis design and software interpretation are proposed applications of
+the reference; source attribution does not establish independent validation
+or imply endorsement of independent adaptations. The existing MEAP worked
+example is reproduced as examples/meap_example.py without logic changes.
+
+This notice does not grant a new software or documentation license.
+See governance/licensing.md for the pending licensing decision.

@@ -2,7 +2,7 @@
 
 ## Computational architecture specification
 
-Engineering baseline informed by CTPBOK Reference Edition v2.0. See the [source analysis and traceability](reference-traceability.md) and [edition catalog](method-catalog.json). Operation execution policies require validation during development.
+Engineering baseline informed by CTPBOK Reference Edition v2.0. See the [source analysis and traceability](../foundations/reference-traceability.md) and [edition catalog](../../method-catalog.json). Operation execution policies require validation during development.
 
 ## 1. Executive summary
 
@@ -10,7 +10,7 @@ NOESIS is a general-purpose computational infrastructure for coordinating, execu
 
 An orchestration policy selects eligible operations based on unresolved issues, available evidence, and inquiry purpose. Each execution proposes a change with provenance. Validation and authorization precede acceptance. A human reviewer retains authority over consequential judgments and closure.
 
-This document specifies the full NOESIS architecture. The companion [MEAP specification](MEAP-SPECIFICATION.md) defines a bounded executable-architecture baseline. The MEAP demonstrates selected boundaries and contracts in a local, deterministic slice; it is not a claim that the full system or its substantive analytical methods are validated. The first increment should demonstrate reconsideration after contrary evidence using a few operation contracts.
+This document specifies the full NOESIS architecture. The companion [MEAP specification](meap-specification.md) defines a bounded executable-architecture baseline. The MEAP demonstrates selected boundaries and contracts in a local, deterministic slice; it is not a claim that the full system or its substantive analytical methods are validated. The first increment should demonstrate reconsideration after contrary evidence using a few operation contracts.
 
 ## 2. System definition
 
@@ -197,9 +197,11 @@ A configuration G=(V,E,θ,F) has entities, typed relations, parameters and frame
 
 ## 18. Python implementation architecture
 
+The package names and layout below are candidate engineering choices, not currently implemented modules. The [repository layout decision](../decisions/0005-repository-organization.md) proposes a consolidated `src/noesis/` namespace; the MEAP may begin as a smaller standalone slice.
+
 Use Python 3.12 as a provisional baseline. Keep kernel records and ports in standard-library dataclasses and typing protocols, with Pydantic considered at input boundaries for schema export and validation. SQLite supports an initial single-machine deployment. Evaluate PostgreSQL for concurrent clients and transaction isolation. Consider NetworkX for bounded in-memory graphs, OR-Tools for constrained search and RDFLib for exchange. Add each dependency when measured use warrants it. Package with pyproject.toml, a locked development environment, pytest and optional Hypothesis. Version operation definitions, schemas, adapters and application separately.
 
-The repository MEAP realization should follow the package and maturity boundaries in the [MEAP specification](MEAP-SPECIFICATION.md#11-repository-architecture). The illustrative worked example is a local architecture exercise; it does not elevate the repository’s implementation maturity until executable package and tests exist.
+The repository MEAP realization should follow the package and maturity boundaries in the [MEAP specification](meap-specification.md#11-repository-architecture). The illustrative worked example is a local architecture exercise; it does not elevate the repository’s implementation maturity until executable package and tests exist.
 
 ```mermaid
 classDiagram
@@ -254,7 +256,7 @@ Packages: kernel contains records and ports; catalog loads edition data; orchest
 
 ## 21. Requirements traceability matrix
 
-The catalog contains eight domains, 64 components and 143 operations matched against the full entries and the quick reference. The [source-derived matrix](reference-traceability.md#source-derived-requirements-and-tests) identifies edition locators for the main architectural requirements. For each catalog row, retain edition ID, stable item ID, locator, source field, requirement, implemented contract, validation fixture, reviewer and disposition. Do not invent missing definitions, dependencies or locators.
+The catalog contains eight domains, 64 components and 143 operations matched against the full entries and the quick reference. The [source-derived matrix](../foundations/reference-traceability.md#source-derived-requirements-and-tests) identifies edition locators for the main architectural requirements. For each catalog row, retain edition ID, stable item ID, locator, source field, requirement, implemented contract, validation fixture, reviewer and disposition. Do not invent missing definitions, dependencies or locators.
 
 | ID | Basis in supplied brief | Architecture | Verification |
 |---|---|---|---|

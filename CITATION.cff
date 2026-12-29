@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use the Noesis research design, cite the relevant revision and acknowledge the methodological source."
+title: "Noesis Project: Cognitive Orchestration System"
+type: software
+authors:
+  - family-names: Rijos
+    given-names: Avery
+repository-code: "https://github.com/averyarijos/ctpbok_system"
+abstract: "Experimental research and engineering project exploring explicit methodological orchestration and persistent inquiry state; not a validated production system."
+references:
+  - type: book
+    title: "Critical Technical Pluralism: The CTP Body of Knowledge (CTPBOK), Reference Edition v2.0"
+    authors:
+      - family-names: Rijos
+        given-names: Avery
+    year: 2026
