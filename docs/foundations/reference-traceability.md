@@ -2,7 +2,7 @@
 
 Source: Avery Rijos, *The CTP Body of Knowledge*, Reference Edition v2.0, December 28, 2026, CC BY 4.0. Page numbers follow the supplied PDF. [License terms](https://creativecommons.org/licenses/by/4.0/).
 
-The [method catalog](method-catalog.json) is an attributed extraction with normalized layout and editorial field names. It records component definitions and, for each operation, the definition, purpose, applicability, inputs, procedure, tools, output and quality guidance, failures, limits, handoffs and review text. It also records the four fields of each §10 quick reference. The numerical mention index is a navigation aid. Mentions can signal suggested follow-up, limits, examples, or actual dependencies and require semantic review before use as executable edges. Source text and software contracts have independent versions.
+The [method catalog](../../method-catalog.json) is an attributed extraction with normalized layout and editorial field names. It records component definitions and, for each operation, the definition, purpose, applicability, inputs, procedure, tools, output and quality guidance, failures, limits, handoffs and review text. It also records the four fields of each §10 quick reference. The numerical mention index is a navigation aid. Mentions can signal suggested follow-up, limits, examples, or actual dependencies and require semantic review before use as executable edges. Source text and software contracts have independent versions.
 
 ## Coverage against the edition
 

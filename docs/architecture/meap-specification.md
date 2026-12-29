@@ -41,12 +41,12 @@ Use a MEAP when it matters whether proposed component boundaries and handoffs wo
 
 | Artifact | Observed content | Implication |
 |---|---|---|
-| [README.md](README.md) | Design-stage navigation and catalog lookup | Preserve the documentation-first repository and existing entry points |
-| [architecture.md](architecture.md) | Requirements, ontology, event-oriented state design, operation adapters, branch and revision semantics, Python plan | Reuse the kernel and executor boundaries and document prototype reductions |
-| [reference-traceability.md](reference-traceability.md) | Edition locators, domain counts and candidate first operations | Preserve method IDs and source qualifiers |
-| [method-catalog.json](method-catalog.json) | Edition metadata, 8 domains, 64 components, 143 operations and source fields | Use as read-only design input. Numeric mentions require interpretation before becoming executable edges |
+| [README.md (original guide)](../foundations/design-baseline.md) | Design-stage navigation and catalog lookup | Preserve the documentation-first repository and existing entry points |
+| [architecture.md](system-architecture.md) | Requirements, ontology, event-oriented state design, operation adapters, branch and revision semantics, Python plan | Reuse the kernel and executor boundaries and document prototype reductions |
+| [reference-traceability.md](../foundations/reference-traceability.md) | Edition locators, domain counts and candidate first operations | Preserve method IDs and source qualifiers |
+| [method-catalog.json](../../method-catalog.json) | Edition metadata, 8 domains, 64 components, 143 operations and source fields | Use as read-only design input. Numeric mentions require interpretation before becoming executable edges |
 
-The tracked baseline contains no package, runtime entry point, automated suite, dependency manifest, or deployment configuration. Architecture decisions for a modular kernel, relational event storage, shared configurations and human review are documented proposals. The local slice explores a subset through an in-memory mechanism. Durable replay, branch merging, production permissions and full catalog execution remain later decisions or increments.
+At the time of this specification, the tracked baseline contained no package, runtime entry point, automated suite, dependency manifest, or deployment configuration. Repository preparation subsequently extracted the worked example and added artifact checks; the runtime package remains unimplemented. Architecture decisions for a modular kernel, relational event storage, shared configurations and human review are documented proposals. The local slice explores a subset through an in-memory mechanism. Durable replay, branch merging, production permissions and full catalog execution remain later decisions or increments.
 
 ### 2.3 Methodological source and implications
 
@@ -596,6 +596,8 @@ Recorded origin for the run is one of example fixture, real local state behavior
 
 ## 11. Repository architecture
 
+The following trees are original implementation candidates from the design-stage baseline, not the present checkout. See the [repository organization proposal](../decisions/0005-repository-organization.md) and [current layout](../../README.md#repository-layout). Root `method-catalog.json` remains stable for readers; documentation is now organized under `docs/`.
+
 ### 11.1 Minimal proposed realization
 
 ```text
@@ -741,7 +743,7 @@ Record the revision of the implementation, scenario ID, configuration, tests exe
 
 ## 17. Worked Python example
 
-The following single standard-library block can be copied into an isolated scratch file for review. Executing it normally prints the scenario result. Running it with `--test` executes the included integration checks. The fixed fixture assesses candidate impact and simulates selection. Authorization here is a declared fixture identity, which demonstrates a guard without testing real authentication. Real local state mutation, stale revision checks, authority checks, and observable event ordering are exercised.
+The following single standard-library block can be copied into an isolated scratch file for review. An identical standalone extraction is available at [examples/meap_example.py](../../examples/meap_example.py); it is a demonstration, not the Kernel package. Executing it normally prints the scenario result. Running it with `--test` executes the included integration checks. The fixed fixture assesses candidate impact and simulates selection. Authorization here is a declared fixture identity, which demonstrates a guard without testing real authentication. Real local state mutation, stale revision checks, authority checks, and observable event ordering are exercised.
 
 ```python
 import json
