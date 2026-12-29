@@ -1,25 +1,18 @@
-# Public release readiness
+# Public release record
 
-The repository is currently private. This checklist is a proposed release gate, not authorization to publish.
+The NOESIS repository is publicly available. Its current release comprises the research and design materials, CTPBOK v2.0 catalog, and an operational illustrative MEAP scenario with repository checks. This record describes repository publication and does not claim production-system maturity.
 
-## Technical and methodological
-- [ ] Review the repository reorganization and confirm preserved content and compatibility.
-- [ ] Confirm the existing design and catalog match the intended edition and no unsupported claims are presented as verified.
-- [ ] Run the example and repository tests; record environment, failures and limitations.
-- [ ] Distinguish documentation, demonstration, candidate contracts, implemented behavior and empirical validation.
-- [ ] Review README, release status, attribution, contribution and reporting guidance.
+## Released scope
+- [x] Repository made publicly available for inspection.
+- [x] Design artifacts, source-attributed catalog, research and governance materials published.
+- [x] Standalone example and repository checks available to run locally.
+- [x] Documentation distinguishes the example from production components and empirical validation.
 
-## Rights, security and governance
-- [ ] Inspect the full upstream Git history, branches, tags, releases, assets and workflows for secrets, private data and material that cannot be published. Inspect commit author metadata if it may contain private information.
-- [ ] Confirm contributor rights and third-party licenses; approve license configuration and add full license texts.
-- [ ] Review name/trademark availability and legal implications of disclosure if patent rights matter.
-- [ ] Determine and test a private vulnerability reporting route and moderation process.
-- [ ] Approve governance charter and appoint decision/review roles as appropriate; distinguish the proposed Foundation from the current project.
-- [ ] Confirm the intended repository owner, name, visibility and release scope.
+## Continuing maintenance
+- [ ] Keep repository-authored license status clear; public availability alone is not a license grant.
+- [ ] Review repository rights, attribution and third-party material as the project evolves.
+- [ ] Maintain a private vulnerability reporting route and moderation process.
+- [ ] Review README, release status, contribution and reporting guidance with substantive changes.
+- [ ] Inspect final public tree and links after significant repository updates and keep release notes current.
 
-## Publication decision
-- [ ] Maintainer explicitly approves the review diff or private pull request.
-- [ ] Maintainer separately approves license adoption and the visibility change.
-- [ ] Inspect final public tree and links after publication and issue a clearly labeled pre-release announcement.
-
-If any blocking issue remains, keep the repository private. Do not change visibility or publish materials merely because the repository structure is prepared.
+The repository's public status does not establish the proposed Foundation or confer licenses beyond those explicitly stated for source material. See [licensing plan](licensing.md).
