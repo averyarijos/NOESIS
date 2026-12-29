@@ -1,18 +1,23 @@
-# CTPBOK Computational Architecture
+# NOESIS
 
-A design for supporting, documenting, and revising intellectual inquiry using Avery Rijos’s *Critical Technical Pluralism Body of Knowledge, Reference Edition v2.0*. The proposed system helps analysts select methods based on what is uncertain, preserve the limits of each finding, compare alternatives, and reopen decisions when their basis changes.
+## Cognitive Orchestration System
 
-**Project status:** Architecture and reference data. The operation catalog is available as JSON. The Python kernel, executors, CLI, API, and workspace described in the specification are proposed.
+A general-purpose computational infrastructure for the coordination, execution, evaluation, and governance of intellectual work.
+
+Powered by Critical Technical Pluralism Body of Knowledge (CTPBOK).
+
+**Project status:** Specification and reference data. The operation catalog is available as JSON. NOESIS architecture is proposed, and the MEAP is a bounded executable-architecture baseline rather than evidence of complete domain effectiveness.
 
 ## Repository guide
 
 | File | Start here if you want to |
 | --- | --- |
-| [Architecture specification](architecture.md) | Understand system requirements, inquiry state, execution contracts, architectural decisions, and the Python implementation plan |
+| [MEAP specification](MEAP-SPECIFICATION.md) | Understand the Minimum Executable Architectural Prototype methodology, component model, maturity gates, verification strategy, and illustrative Python slice |
+| [NOESIS architecture](architecture.md) | Understand the full cognitive orchestration system: requirements, inquiry state, execution contracts, architectural decisions, and the Python implementation plan |
 | [Reference traceability](reference-traceability.md) | Find PDF page references, distinguish methodological requirements from engineering choices, and review proposed verification scenarios |
 | [Method catalog](method-catalog.json) | Look up editions, domains, components, or operations in structured form |
 
-For an architecture review, read the concept of operations and the sections on operation contracts, inquiry state, and orchestration. For a methodological review, start with the traceability matrix and follow its page references into the source edition.
+For an architecture review, read the MEAP specification and then the NOESIS concept of operations, operation contracts, inquiry state, and orchestration sections. For a methodological review, start with the traceability matrix and follow its page references into the source edition.
 
 ## How an inquiry would work
 
@@ -30,10 +35,15 @@ For example, neighborhood water pressure readings may warrant a local finding wh
 | --- | --- |
 | Method catalog | Supplies edition-specific operation guidance and source locators |
 | Computational kernel | Defines inquiry state, operation contracts, validation, and versioned changes |
-| Orchestration | Selects eligible operations, coordinates branches, and records reasons to continue, switch methods, or stop |
+| Cognitive orchestration | Selects eligible operations, coordinates branches, and records reasons to continue, switch methods, or stop |
 | Analytical engines | Investigate existing configurations and explore alternatives using a shared representation of entities, relations, and constraints |
-| Executors and adapters | Connect human review, computational tools and optional AI services through common contracts while preserving the provenance and limits of each result |
+| Executors and adapters | Connect human review, computational tools, and optional AI services through common contracts while preserving provenance and limits |
 | Evaluation and persistence | Assess outputs and maintain an audit trail of findings, decisions, revisions, and reopening |
+| Governance and review | Control consequential judgments, authority, closure, and reopening |
+
+NOESIS is the system name. CTPBOK is the methodological foundation. The MEAP is the first implementation strategy: it exercises a thin, representative slice of component boundaries and handoffs while deliberately labeling fixtures, simulations, maturity, and unresolved mechanisms.
+
+The first MEAP slice registers a scoped conclusion, selects a decision-sensitive issue, records provisional closure under explicit authority, and reopens the inquiry when matching evidence arrives. It also demonstrates irrelevant evidence, unauthorized writes, stale writes, and contract rejection. These checks establish architectural behavior, not complete analytical effectiveness.
 
 Two dimensions apply throughout inquiry. The **modal dimension** distinguishes what is actual from what is possible under stated conditions. The **constitutive dimension** relates a phenomenon to a selected whole, its constituents, and the levels where mechanisms and effects occur. An investigation may use several orientations as the question requires.
 

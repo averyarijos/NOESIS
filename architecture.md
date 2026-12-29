@@ -1,10 +1,16 @@
-# Computational Architecture Specification for Critical Technical Pluralism
+# NOESIS Cognitive Orchestration System
+
+## Computational architecture specification
 
 Engineering baseline informed by CTPBOK Reference Edition v2.0. See the [source analysis and traceability](reference-traceability.md) and [edition catalog](method-catalog.json). Operation execution policies require validation during development.
 
 ## 1. Executive summary
 
-Build a Python kernel that records inquiry as a series of revisable decisions and delegates intellectual operations to interchangeable executors. An orchestration policy selects eligible operations based on unresolved issues, available evidence, and inquiry purpose. Each execution proposes a change with provenance. Validation and authorization precede acceptance. A human reviewer retains authority over consequential judgments and closure. The first increment should demonstrate reconsideration after contrary evidence, using a few operation contracts.
+NOESIS is a general-purpose computational infrastructure for coordinating, executing, evaluating, and governing intellectual work. Powered by CTPBOK, it provides a Python-oriented architectural baseline for a system that records inquiry as a series of revisable decisions and delegates intellectual operations to interchangeable executors.
+
+An orchestration policy selects eligible operations based on unresolved issues, available evidence, and inquiry purpose. Each execution proposes a change with provenance. Validation and authorization precede acceptance. A human reviewer retains authority over consequential judgments and closure.
+
+This document specifies the full NOESIS architecture. The companion [MEAP specification](MEAP-SPECIFICATION.md) defines a bounded executable-architecture baseline. The MEAP demonstrates selected boundaries and contracts in a local, deterministic slice; it is not a claim that the full system or its substantive analytical methods are validated. The first increment should demonstrate reconsideration after contrary evidence using a few operation contracts.
 
 ## 2. System definition
 
@@ -193,6 +199,8 @@ A configuration G=(V,E,θ,F) has entities, typed relations, parameters and frame
 
 Use Python 3.12 as a provisional baseline. Keep kernel records and ports in standard-library dataclasses and typing protocols, with Pydantic considered at input boundaries for schema export and validation. SQLite supports an initial single-machine deployment. Evaluate PostgreSQL for concurrent clients and transaction isolation. Consider NetworkX for bounded in-memory graphs, OR-Tools for constrained search and RDFLib for exchange. Add each dependency when measured use warrants it. Package with pyproject.toml, a locked development environment, pytest and optional Hypothesis. Version operation definitions, schemas, adapters and application separately.
 
+The repository MEAP realization should follow the package and maturity boundaries in the [MEAP specification](MEAP-SPECIFICATION.md#11-repository-architecture). The illustrative worked example is a local architecture exercise; it does not elevate the repository’s implementation maturity until executable package and tests exist.
+
 ```mermaid
 classDiagram
   class OperationSpec
@@ -238,8 +246,8 @@ Packages: kernel contains records and ports; catalog loads edition data; orchest
 
 | Increment | Scope and deliverable | Dependencies and risks | Gate and verification |
 |---|---|---|---|
-| 0 | Review a representative source-linked operation sample from the extracted edition catalog | Reviewer availability. Risk of overinterpreting ambiguous passages | Reviewer accepts mappings and unresolved fields are explicitly tagged |
-| 1 | Build a local kernel with evidence registration, scoped claim review, issue selection, and reopening. Use source-linked contracts for 8.1.1, 2.4.2 and 8.4.2, with 8.1.2 for method switching | Stable schema and scenario fixtures. Risk of overfitting operations | Replay a complete inquiry. Demonstrate a branch, contradiction, human judgment and reconsideration |
+| 0 | Review a representative source-linked operation sample from the extracted edition catalog; finalize the MEAP slice and acceptance claims | Reviewer availability. Risk of overinterpreting ambiguous passages | Reviewer accepts mappings, unresolved fields are explicitly tagged, and the MEAP scope and evidence limits are approved |
+| 1 | Realize the NOESIS MEAP locally with evidence registration, scoped claim review, issue selection, authority-controlled closure, and reopening. Use source-linked contracts for 8.1.1, 2.4.2 and 8.4.2, with 8.1.2 for method switching | Stable schema and scenario fixtures. Risk of overfitting operations | Replay a complete inquiry. Demonstrate a branch, contradiction, human judgment and reconsideration. Pass the MEAP Definition of Done for the exercised slice |
 | 2 | Add configuration comparison, constraint checking, and transformation proposals | Shared configuration semantics. Risk of treating model feasibility as material feasibility | Independent checks reproduce formal outputs and preserve unknown viability |
 | 3 | Add external adapters, parallel scheduling, API and review workspace | Data controls, branch semantics and stable ports. Risk of nondeterminism and stale changes | Exercise interrupted runs, two concurrent writers and reproducible export |
 | 4 | Expand edition coverage in reviewed batches | Validated abstractions and curation capacity | Audit coverage, run scenario suites and document method-specific limitations before each batch |
@@ -266,5 +274,7 @@ The catalog contains eight domains, 64 components and 143 operations matched aga
 Catalog curators need agreement on granularity and operation identity across editions. Revision propagation can overwhelm reviewers if dependencies are too broad. Evidence with restricted retention can limit reproducibility. Conflicting values require governance over who may close an inquiry. Model drift limits rerun equivalence. Configuration identity across historical, hypothetical, and transformed states needs pilot evidence. Track each risk through increment gates and keep dissent and rejected models available for review.
 
 ## 23. Glossary
+
+**NOESIS** is the Cognitive Orchestration System: infrastructure for coordinating, executing, evaluating, and governing intellectual work. **CTPBOK** is Critical Technical Pluralism Body of Knowledge, the methodological foundation used by NOESIS. **MEAP** is the Minimum Executable Architectural Prototype: a bounded realization used to test selected architectural responsibilities and contracts.
 
 **Applicability** describes whether a method can address an issue within the current context. **Frame** specifies scope, time, level and assumptions. **Receipt** records execution and its declared conditions. **Provisional closure** is a reviewed decision to suspend investigation with explicit reopening conditions. **Constitutive context** relates entities and claims to a specified whole and its parts. **Modal context** identifies how a claim relates to actuality or possibility. **Provenance** links evidence, revisions, methods, authors and decisions across the inquiry.
