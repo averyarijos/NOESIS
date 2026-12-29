@@ -1,10 +1,10 @@
 # Development roadmap
 
-**Status:** Proposed, evidence-gated. No dates, staffing commitments, funding commitments or performance claims are implied.
+**Status:** Public and operational as a research repository. Development milestones remain evidence-gated; no dates, staffing commitments, funding commitments or performance claims are implied.
 
 | Milestone | Deliverables | Decision gate |
 | --- | --- | --- |
-| M0 — Repository baseline | Relocated design artifacts, catalog integrity, public review package, institutional proposal and example | Maintainer approves layout and release preparation; private until separately authorized |
+| M0 — Public repository release | Public design artifacts, catalog, governance and research materials, runnable illustrative MEAP example and repository checks | Released. Maintain accurate scope, rights notices, issue handling and contribution guidance |
 | M1 — Minimum executable architecture | Review operation contracts for a small representative set; typed state, selection, revision, authorization, closure and reopening; local deterministic entry point | Positive/negative contract and end-to-end tests, inspectable trace, explicit maturity limits |
 | M2 — Analytical Kernel | Persistent inquiry state, semantic applicability, recorded provenance, adapter substitution, independent review boundaries, budget and error controls | Demonstrate relevant state changes, consistency, replay and authorized decisions; no general effectiveness claim |
 | M3 — Comparative validation | Matched prompt/corpus, existing-controller and Noesis comparisons; public protocols, reviewer rubrics and retained limitations | Incremental benefit warrants complexity; otherwise simplify, revise or stop |
