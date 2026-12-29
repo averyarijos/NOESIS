@@ -21,7 +21,7 @@ Advance human intellectual agency through accessible, inspectable, pluralistic, 
 | Entity | Responsibility |
 | --- | --- |
 | Critical Technical Pluralism (CTP) | Meta-methodology; contextual selection and revision of intellectual operations |
-| [CTPBOK v2.0](docs/foundations/README.md) | Methodological reference: 8 domains, 64 components, 143 intellectual operations |
+| [CTPBOK Reference Edition v2.0 (PDF)](docs/foundations/CTPBOK-Reference-Edition-v2.0.pdf) | Primary methodological reference: 8 domains, 64 components, 143 intellectual operations; see [source notes](docs/foundations/README.md) |
 | Noesis COS | Proposed integrated cognitive orchestration system |
 | [Noesis Kernel](docs/architecture/system-architecture.md) | Inquiry state, operation contracts, methodological control, review and state transitions |
 | Execution resources | Humans, LLMs, algorithms and tools acting through explicit contracts |
@@ -38,7 +38,7 @@ NOESIS is the proposed computational infrastructure for putting that knowledge t
 
 In this relationship, **CTP supplies the methodological orientation; the CTPBOK supplies structured source knowledge; NOESIS supplies the computational architecture for representing, coordinating, and reviewing inquiry**. The catalog alone does not perform orchestration, and an operation's presence in the reference does not guarantee that it is appropriate or that an executor's result is correct. The proposed Kernel and Workspace remain future development. The released repository includes source materials, specifications, and a bounded illustrative MEAP scenario; it does not yet implement the full CTP-informed system or establish empirical gains in reasoning quality.
 
-For source attribution and extraction details, see [foundations and traceability](docs/foundations/README.md), [the method catalog](method-catalog.json), and [NOTICE](NOTICE). The [system architecture](docs/architecture/system-architecture.md) describes the proposed relationship in technical terms.
+Read the [CTPBOK Reference Edition v2.0 (PDF)](docs/foundations/CTPBOK-Reference-Edition-v2.0.pdf). For source attribution and extraction details, see [foundations and traceability](docs/foundations/README.md), [the method catalog](method-catalog.json), and [NOTICE](NOTICE). The [system architecture](docs/architecture/system-architecture.md) describes the proposed relationship in technical terms.
 
 ```mermaid
 flowchart TD
