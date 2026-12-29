@@ -1,6 +1,6 @@
 # Licensing recommendation
 
-**Decision pending. This document is not a license grant.** Publication, license adoption, transfers of ownership and trademark claims require separate maintainer approval and, where appropriate, legal review.
+**Decision pending. This document is not a license grant.** The NOESIS repository is publicly released, but repository publication, license adoption, transfers of ownership and trademark claims are separate matters requiring maintainer approval and, where appropriate, legal review.
 
 | Asset | Current or proposed treatment |
 | --- | --- |
@@ -18,7 +18,7 @@ The original corpus already permits sharing and adaptation, including commercial
 
 Apache-2.0 is the recommended default for broad adoption and interoperability; its text contains an express contributor patent-license provision. MIT is a simpler permissive alternative. MPL-2.0 offers a file-level reciprocal approach; GPL-3.0 and AGPL-3.0 offer stronger reciprocity under their terms. Favor a reciprocal option only if its effects on contribution, compatibility and hosted deployment align with the project's goals. Open licensing can allow competing implementations and commercial use; nonprofit stewardship and reputation, not exclusivity over CTPBOK, would underpin institutional differentiation.
 
-## Before a public release
+## Continuing licensing work
 
 - Confirm ownership and contributor permissions, including existing example code and documentation.
 - Review third-party material and source notices, privacy and security; settle contribution policy.
