@@ -4,7 +4,7 @@
 
 Noesis is a research and engineering initiative investigating how intellectual work can be represented, coordinated, evaluated, and revised as a persistent system of inquiry. Its proposed Cognitive Orchestration System (Noesis COS) uses methodological knowledge as an explicit computational resource, rather than relying exclusively on an AI model's implicit choices.
 
-**Status: pre-release research and architecture.** The CTPBOK v2.0 catalog and technical specifications exist. A standalone illustrative MEAP scenario is available. A production Kernel, Workspace, and empirically validated reasoning capabilities do not yet exist. The project is preparing for public review; the proposed nonprofit Foundation has not been established.
+**Status: publicly released and operational as a research repository.** The repository is public, the CTPBOK v2.0 catalog and technical specifications are available, and the standalone illustrative MEAP scenario and repository checks can be run locally. The release provides inspectable design artifacts and a bounded demonstration. The production Kernel, Workspace, and empirically validated reasoning capabilities remain future development; the proposed nonprofit Foundation has not been established.
 
 ## Why Noesis?
 
@@ -87,7 +87,7 @@ governance/          Mission, stewardship, licensing and launch gates
 
 The catalog remains at the root for compatibility with existing readers. The planned package folders are reserved, not implemented. There are no package installation or production deployment instructions yet.
 
-## Inspect the existing artifacts
+## Run the available demonstration and checks
 
 Requires Python 3.12 (provisional target) and the standard library.
 
@@ -113,18 +113,18 @@ python3 examples/meap_example.py --test
 python3 -m unittest discover -s tests -v
 ```
 
-The scenario uses supplied candidate-impact assessments and an in-memory store. It tests guarded state transitions, not independent analytical validity or real authentication. No model API keys are needed. See [examples](examples/README.md) and [tests](tests/README.md).
+The scenario uses supplied candidate-impact assessments and an in-memory store. It exercises guarded state transitions, not independent analytical validity or production deployment. No model API keys are needed. See [examples](examples/README.md) and [tests](tests/README.md).
 
 ## Research and contribution
 
-The immediate goal is to review a thin executable slice that can select an issue, close a scoped inquiry with explicit authority, and reopen it when a matching evidence event arrives. The next decision is whether that architecture adds measurable value over prompt-and-corpus baselines. Contributions should identify the uncertainty or requirement they address and evidence that could disconfirm the proposal.
+The current executable example is a bounded local architecture demonstration. The next research goal is to determine whether explicit inquiry state and methodological orchestration add measurable value over prompt-and-corpus baselines. Contributions should identify the uncertainty or requirement they address and evidence that could disconfirm the proposal.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md), [GOVERNANCE.md](GOVERNANCE.md), and [SECURITY.md](SECURITY.md). Contributions and public release are subject to the [licensing and publication decisions](governance/publication-checklist.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md), [GOVERNANCE.md](GOVERNANCE.md), and [SECURITY.md](SECURITY.md). The repository is publicly available for review; contribution licensing and broader release governance remain subject to the [licensing and publication decisions](governance/publication-checklist.md).
 
 ## Source and licensing status
 
 Avery Rijos, *Critical Technical Pluralism: The CTP Body of Knowledge (CTPBOK), Reference Edition v2.0*, 2026. The source publication is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the catalog is an attributed, normalized extraction with editorial grouping. See [NOTICE](NOTICE) and [reference traceability](docs/foundations/reference-traceability.md).
 
-The proposed software license is Apache-2.0; the proposed original documentation and research-material license is CC BY 4.0. These recommendations are **not yet a grant of those licenses for repository-authored materials**. See [licensing plan](governance/licensing.md). Do not infer a blanket source-code license from the CTPBOK license.
+The proposed software license is Apache-2.0; the proposed original documentation and research-material license is CC BY 4.0. These recommendations are **not yet a grant of those licenses for repository-authored materials**. Public availability does not itself grant a license. See [licensing plan](governance/licensing.md). Do not infer a blanket source-code license from the CTPBOK license.
 
 Suggested attribution and citation information: [CITATION.cff](CITATION.cff).
